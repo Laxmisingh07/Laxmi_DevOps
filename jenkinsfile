@@ -12,8 +12,8 @@ pipeline {
 
         stage('Show Files') {
             steps {
-                sh 'pwd'
-                sh 'ls -la'
+                bat 'cd'
+                bat 'dir'
             }
         }
 
